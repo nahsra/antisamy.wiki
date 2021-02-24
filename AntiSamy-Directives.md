@@ -1,4 +1,4 @@
-This page explains the purpose of the "directives" in AntiSamy policy files, and what support they have in different versions.
+This page explains the purpose of the "directives" in AntiSamy policy files.
 | Directive | Type | Default Value |
 | --------- | ---- | --------------|
 | **useXHTML** <p> When this feature is on, AntiSamy will output the sanitized data in XHTML format as opposed to just regular HTML. | boolean | false |
