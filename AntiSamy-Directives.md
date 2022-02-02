@@ -1,7 +1,7 @@
 This page explains the purpose of the "directives" in AntiSamy policy files. It contains default values for the main example policy file `antisamy.xml` and for a scenario with no directives (code defaults). Directives supported by [AntiSamy .Net](https://github.com/spassarop/antisamy-dotnet/) may be slightly different.
 | Directive | Type | Default policy value | Default code value | Supported in AntiSamy Java? | Supported in [AntiSamy .Net](https://github.com/spassarop/antisamy-dotnet/)? |
 | --------- | ---- | --------------| -------------- | ---- | ---- |
-| **useXHTML** <p> When this feature is on, AntiSamy will output the sanitized data in XHTML format as opposed to just regular HTML. | boolean | false | false | Yes | Yes |
+| **useXHTML** <p> When this feature is on, AntiSamy will output the sanitized data in XHTML format as opposed to just regular HTML. | boolean | true | false | Yes | Yes |
 | **omitXMLDeclaration** <p> When "useXHTML" is turned on, AntiSamy will automatically prepend the XML header. Enabling this feature will tell AntiSamy not to do that. | boolean | true | false | Yes | Yes |
 | **omitDoctypeDeclaration** <p> Enabling this feature will tell AntiSamy to not prepend the `<!DOCTYPE html ...>` initial tag. | boolean | true | false | Yes | Yes |
 | **formatOutput** <p> When enabled, AntiSamy will automatically format the output according to some basic rules and indentation. Kind of like "pretty print." | boolean | true | false | Yes | No |
